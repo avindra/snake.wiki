@@ -18,3 +18,9 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
 Esbuild is indeed very fast; however be cautious about support your users may need if you adopt anything from this. For example, IE11 will not work: the code emitted by vanilla `esbuild` contains arrow functions, which is fine for most modern web browsers, but will break in IE11 and other older browsers.
 
 **TLDR;** JavaScript is now significantly easier with an even faster development environment. New projects can probably get away with only using Deno, if they are sufficiently simple (can be implemented purely in JavaScript).
+
+:bowing_man: thank you for serving the web for many years, especially `Babel`. The Legendary Babel/Webpack stack still has [one significant](https://github.com/avindra/avindra.github.io#implementation) place in my coding life
+
+Pictured below: two people at a JavaScript conference (Henry Zhu and Tobias Koppers, the most significant maintainers of `babel` and `webpack`).
+
+![@sokra and @hzoo](https://i.imgur.com/aCqOiCd.jpg)
