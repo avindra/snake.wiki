@@ -3,6 +3,8 @@
 This project features (as build tools):
 
  * [Deno](https://deno.land/) (source code is tested with built-in `deno test`)
+   * Now users [SWC](https://swc.rs/) which is comparable to esbuild speed
+   * Has an in-built [Bundler](https://deno.land/manual/tools/bundler) that might replace esbuild
  * [Node.js 15](https://github.com/nodejs/node/blob/master/doc/changelogs/CHANGELOG_V15.md#15.0.0)
  * [esbuild](https://github.com/evanw/esbuild) (CPU native program serving as the bundler)
 
