@@ -9,3 +9,4 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
 
  * Serves as a gradual way to adopt Deno more wholly (story around TensorFlow support unclear at this time)
  * Code will become more portable (and thus more sound) if it needs to run on both platforms
+ * This stack is probably broken for IE11 (untested)
