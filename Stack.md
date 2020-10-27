@@ -11,4 +11,4 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
  * Serves as a gradual way to adopt Deno more wholly (story around TensorFlow support unclear at this time)
  * Code will become more portable (and thus more sound) if it needs to run on both platforms
 
-Esbuild is indeed very fast; however be cautious about your user support. For example, IE11 (untested) will not work: the code emitted by vanilla `esbuild` contains arrow functions, which is fine for most modern web browsers, but will break in IE11 and other older browsers.
+Esbuild is indeed very fast; however be cautious about support your users may need if you adopt anything from this. For example, IE11 will not work: the code emitted by vanilla `esbuild` contains arrow functions, which is fine for most modern web browsers, but will break in IE11 and other older browsers.
