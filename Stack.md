@@ -1,9 +1,11 @@
+## The new JavaScript stack
+
 2020 is an exciting time for JavaScript, as it has been since about 2015 or so.
 
 This project features (as build tools):
 
  * [Deno](https://deno.land/) (source code is tested with built-in `deno test`)
-   * Now users [SWC](https://swc.rs/) which is comparable to esbuild speed
+   * Now uses [SWC](https://swc.rs/) which has comparable agility to esbuild
    * Has an in-built [Bundler](https://deno.land/manual/tools/bundler) that might replace esbuild
  * [Node.js 15](https://github.com/nodejs/node/blob/master/doc/changelogs/CHANGELOG_V15.md#15.0.0)
  * [esbuild](https://github.com/evanw/esbuild) (CPU native program serving as the bundler)
@@ -14,3 +16,5 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
  * Code will become more portable (and thus more sound) if it needs to run on both platforms
 
 Esbuild is indeed very fast; however be cautious about support your users may need if you adopt anything from this. For example, IE11 will not work: the code emitted by vanilla `esbuild` contains arrow functions, which is fine for most modern web browsers, but will break in IE11 and other older browsers.
+
+**TLDR;** JavaScript is now significantly easier with an even faster development environment. New projects can probably get away with only using Deno, if they are sufficiently simple (can be implemented purely in JavaScript).
