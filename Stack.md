@@ -19,6 +19,8 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
 
 **TLDR;** JavaScript is now significantly easier with an even faster development environment. New projects can probably get away with only using Deno, if they are sufficiently simple (can be implemented purely in JavaScript).
 
+## :dolphin:  So long, thanks for all the :fish:, Babel
+
 :bowing_man: thank you for serving the web for many years, especially `Babel`. The Legendary Babel/Webpack stack still has [one significant](https://github.com/avindra/avindra.github.io#implementation) place in my coding life
 
 Pictured below: two people at a JavaScript conference (Henry Zhu and Tobias Koppers, the most significant maintainers of `babel` and `webpack`).
