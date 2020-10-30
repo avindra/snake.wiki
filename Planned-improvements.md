@@ -4,7 +4,10 @@ There should be at least **4** spawn points, corresponding to each of the quadra
 
 Up to 8 spawn configurations could be possible, if the snake has a chance to go in two directions.
 
-It can be taken steps beyond that, which would pair well with the machine learning effort.
+It can be taken steps beyond that, but the outcome should be:
+
+ * makes game more fun (more varied)
+ * more conditions / variety to explore in ML environment 
 
 ## [medium] 2+ render targets
 
