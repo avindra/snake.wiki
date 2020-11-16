@@ -15,6 +15,8 @@ A console based interface can be built using `blessed` or similar, enabling play
 
 I would prefer to host it on Deno, so I may look at porting or wait for portability to emerge in the toolchain.
 
-## [low] Improve UI "shell"
+## [low] Improve UI integration in site
 
-The shell is kind of quirky and sometimes needs repainting if it gets re-mounted, for example.
+This React/JS hookup problem is tracked in [Issue #4](https://github.com/avindra/avindra.github.io/issues/4).
+
+The main build (fullscreen mode) is fine and has no such issues.
