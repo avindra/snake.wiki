@@ -1,6 +1,6 @@
 # About
 
-In a similar vein to [the C++ tic-tac-toe project](https://github.com/avindra/ttt-plusplus), this project attempts to express a game using a high-level programming language (namely `TypeScript`). So far, structured and functional programming techniques are used throughout.
+In a similar vein to [the C++ tic-tac-toe project](https://github.com/avindra/ttt-plusplus), this project expresses a game using a high-level programming language (namely `TypeScript`). So far, structured and functional programming techniques are used throughout.
 
 It is meant for reference by anyone who is using JavaScript, or TypeScript. 2D Canvas is a blank canvas API upon which can you can lay the foundation for your software, using only a high level programming language, and optionally the coding of some geometric relation(s).
 
