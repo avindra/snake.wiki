@@ -8,7 +8,11 @@ It is meant for reference by anyone who is using JavaScript, or TypeScript. 2D C
 
 The development environment for snake can always be fairly small. In a parallel universe where I didn't encounter TypeScript, the implementation would use the `<script type="module">` which is a robust way to load modern JS. All you would need to do is open the `index.html` page in such a project. I will create one for demonstration purposes later on.
 
-Since things have to be small, TypeScript is certainly the biggest added cost, but it comes with benefits.
+Since things have to be small, TypeScript is certainly the biggest added cost, but it comes with benefits. Namely, these are:
+
+ * ensure use of Canvas API is correct
+ * LSP protocols can assist in text editors
+ * ensure code safety
 
 ## TBD
 
