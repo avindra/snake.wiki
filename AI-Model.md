@@ -1,6 +1,6 @@
 ## Progress
 
- * There exists a branch (`network`) using GPU optimized [releases of tfjs](https://github.com/tensorflow/tfjs/releases) (JavaScript bindings for Tensorflow)
+ * There exists a subtree (`src/net`) for exploring automatic gameplay using ML techniques
  * GPU distributed libraries for Tensorflow.js development have quirks (routine Setup chores)
-   * It is documented and scripted
+   - `make setup` will compile GPU/node releases of [tfjs](https://github.com/tensorflow/tfjs/releases) (JavaScript bindings for Tensorflow)
  * Model and training regime have to be more completely defined
