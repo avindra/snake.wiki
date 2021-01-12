@@ -4,11 +4,12 @@
 
 This project features (as build tools):
 
+ * [esbuild](https://github.com/evanw/esbuild) (CPU native program serving as the bundler)
  * [Deno](https://deno.land/) (source code is tested with built-in `deno test`)
    * Now uses [SWC](https://swc.rs/) which has comparable agility to esbuild
    * Has an in-built [Bundler](https://deno.land/manual/tools/bundler) that might replace esbuild
- * [Node.js 15](https://github.com/nodejs/node/blob/master/doc/changelogs/CHANGELOG_V15.md#15.0.0)
- * [esbuild](https://github.com/evanw/esbuild) (CPU native program serving as the bundler)
+
+[Node.js](https://github.com/nodejs/node/blob/master/doc/changelogs/CHANGELOG_V15.md#15.0.0) is still around for experimental and unfinished ML code using TensorFlow.
 
 Using Deno is a convenience by which I can run unit tests with a simple command. The alternative may have been installing additional build dependencies for code transformation. Such hassles are easily avoided by using Deno's native test runner. Using Deno additionally has two consequences:
 
