@@ -22,7 +22,7 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
 
 ## :dolphin:  So long, thanks for all the :fish:, Babel
 
-:bowing_man: thank you for serving the web for many years, especially `Babel`. The Legendary Babel/Webpack stack still has [one significant](https://github.com/avindra/avindra.github.io#implementation) place in my coding life
+:bowing_man: thank you for serving the web for many years, especially `Babel`. The Legendary Babel/Webpack stack still has [one significant](https://github.com/avindra/avindra.github.io/wiki/Stack.) place in my coding life
 
 Pictured below: two people at a JavaScript conference (Henry Zhu and Tobias Koppers, the most significant maintainers of `babel` and `webpack`).
 
