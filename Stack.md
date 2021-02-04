@@ -20,6 +20,8 @@ Using Deno is a convenience by which I can run unit tests with a simple command.
 
 **TLDR;** JavaScript is now significantly easier with an even faster development environment. New projects can probably get away with only using Deno, if they are sufficiently simple (can be implemented purely in JavaScript).
 
+Partly as a consequence of maintaining this reference implementation, there is a new [javascript development repo](https://build.opensuse.org/project/show/devel:languages:javascript) for openSUSE Linux. It has all the required software such as `deno` and `esbuild`.
+
 ## :dolphin:  So long, thanks for all the :fish:, Babel
 
 :bowing_man: thank you for serving the web for many years, especially `Babel`. The Legendary Babel/Webpack stack still has [one significant](https://github.com/avindra/avindra.github.io/wiki/Stack.) place in my coding life
